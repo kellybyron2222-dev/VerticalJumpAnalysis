@@ -2,6 +2,26 @@
   "trials": [
     {
       "slowMoFactor": 4,
+      "stepOffFrame": 36,
+      "id": "17a534eb-1bb4-4880-8178-e634ffa77644",
+      "createdAt": "2026-12-15T16:07:11.762Z",
+      "fps": 120,
+      "jumpType": "depth",
+      "boxHeightIn": 12,
+      "armSwing": true,
+      "notes": "",
+      "touchdownFrame": 58,
+      "takeoffFrame": 102,
+      "landingFrame": 175,
+      "gctMs": 366.66675,
+      "flightMs": 608.3332499999999,
+      "heightM": 0.4536425653844789,
+      "heightIn": 17.859943519073973,
+      "heightCm": 45.36425653844789,
+      "rsi": 1.2372067153197799
+    },
+    {
+      "slowMoFactor": 4,
       "stepOffFrame": 56,
       "id": "2a7ea077-0b19-4adf-ab65-7d37c4018a9a",
       "createdAt": "2026-11-21T23:53:12.069Z",
@@ -582,6 +602,6 @@
       "rsi": 3.362714883643513
     }
   ],
-  "updatedAt": "2026-12-15T16:06:14.057Z",
+  "updatedAt": "2026-12-15T16:07:13.462Z",
   "deletedIds": []
 }
